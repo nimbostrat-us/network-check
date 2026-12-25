@@ -1,0 +1,7 @@
+# Your own settings, lists, passwords and reports never belong in the repository
+settings.json
+known-devices.csv
+*.bin
+*.log
+received.json
+Network devices *.csv

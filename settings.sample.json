@@ -1,0 +1,12 @@
+{
+  "snmpUser": "netread",
+  "devices": [
+    { "name": "Router", "address": "192.0.2.1" },
+    { "name": "Office switch", "address": "192.0.2.2" },
+    { "name": "Office access point", "address": "192.0.2.3" }
+  ],
+  "networks": ["192.0.2.0/24"],
+  "mixedNetworks": [],
+  "folder": "C:\\ProgramData\\NetworkCheck",
+  "knownDevices": "C:\\ProgramData\\NetworkCheck\\known-devices.csv"
+}
