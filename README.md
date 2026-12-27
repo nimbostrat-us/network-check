@@ -11,6 +11,8 @@ A list of what is on your network, with what you don't recognize at the top. It 
 
 The report is a CSV file that opens in Excel. The scripts never change the router, a switch or an access point.
 
+Video: [See What's on Your Network, and on Which Port](https://youtu.be/1DVZ-ZJ0pWE), or [the Short](https://youtube.com/shorts/lgEWdVz1y0c)
+
 ## What you need
 
 - A router, switches or access points that support SNMPv3 with SHA and AES-128
